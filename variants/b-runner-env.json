@@ -1,0 +1,112 @@
+{
+  "buildDefinition": {
+    "buildType": "https://actions.github.io/buildtypes/workflow/v1",
+    "externalParameters": {
+      "workflow": {
+        "ref": "refs/tags/v0.0.1-qa1",
+        "repository": "https://github.com/ci-robbot/qa-hadron-917-sign",
+        "path": ".github/workflows/qa.yml"
+      }
+    },
+    "internalParameters": {
+      "github": {
+        "event_name": "push",
+        "repository_id": "1479621382",
+        "repository_owner_id": "105103991",
+        "runner_environment": "github-hosted"
+      }
+    },
+    "resolvedDependencies": [
+      {
+        "uri": "git+https://github.com/ci-robbot/qa-hadron-917-sign@refs/tags/v0.0.1-qa1",
+        "digest": {
+          "gitCommit": "f32bb73ec5f4e3887709bc3a8afe5d685865f433"
+        }
+      },
+      {
+        "digest": {
+          "sha256": "f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+        },
+        "uri": "pkg:docker/alpine@3.24.4?digest=sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf&platform=linux%2Famd64"
+      },
+      {
+        "digest": {
+          "sha256": "f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+        },
+        "uri": "pkg:docker/alpine@3.24.4?digest=sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf&platform=linux%2Farm64"
+      },
+      {
+        "digest": {
+          "sha256": "873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315"
+        },
+        "uri": "pkg:docker/docker/buildkit-syft-scanner@stable-1?digest=sha256:873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315&platform=linux%2Famd64"
+      },
+      {
+        "digest": {
+          "sha256": "873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315"
+        },
+        "uri": "pkg:docker/docker/buildkit-syft-scanner@stable-1?digest=sha256:873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315&platform=linux%2Farm64"
+      },
+      {
+        "digest": {
+          "sha256": "38d5765229542a29c929c832f8eb3c2e1f04de627d5b4a98cc844d3c119418a5"
+        },
+        "uri": "pkg:docker/ghcr.io/kairos-io/hadron-sources/acl@2.4.0?platform=linux%2Famd64"
+      },
+      {
+        "digest": {
+          "sha256": "38d5765229542a29c929c832f8eb3c2e1f04de627d5b4a98cc844d3c119418a5"
+        },
+        "uri": "pkg:docker/ghcr.io/kairos-io/hadron-sources/acl@2.4.0?platform=linux%2Farm64"
+      },
+      {
+        "digest": {
+          "sha256": "04e48e6644094b9b6f3b22e5b36c9377a65294f00af56f84cfa16b8a1805cd7f"
+        },
+        "uri": "pkg:docker/ghcr.io/kairos-io/hadron-sources/zlib@1.4?platform=linux%2Famd64"
+      },
+      {
+        "digest": {
+          "sha256": "04e48e6644094b9b6f3b22e5b36c9377a65294f00af56f84cfa16b8a1805cd7f"
+        },
+        "uri": "pkg:docker/ghcr.io/kairos-io/hadron-sources/zlib@1.4?platform=linux%2Farm64"
+      },
+      {
+        "name": "acl.tar.gz",
+        "uri": "https://download.savannah.gnu.org/releases/acl/acl-2.4.0.tar.gz",
+        "digest": {
+          "sha256": "73c853c3d44e1f693e5a96a986f1bd19d3d0dac2c7d453e796177774bc4e5f6a"
+        },
+        "annotations": {
+          "package": "acl",
+          "version": "2.4.0",
+          "mirrors": [
+            "http://download-mirror.savannah.gnu.org/releases/acl/acl-2.4.0.tar.gz"
+          ]
+        }
+      },
+      {
+        "name": "zlib.tar.gz",
+        "uri": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+        "digest": {
+          "sha256": "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+        },
+        "annotations": {
+          "package": "zlib",
+          "version": "1.4",
+          "mirrors": [
+            "https://zlib.net/fossils/zlib-1.4.tar.gz"
+          ]
+        }
+      }
+    ]
+  },
+  "runDetails": {
+    "builder": {
+      "id": "https://github.com/ci-robbot/qa-hadron-917-sign/.github/workflows/qa.yml@refs/tags/v0.0.1-qa1"
+    },
+    "metadata": {
+      "invocationId": "https://github.com/ci-robbot/qa-hadron-917-sign/actions/runs/46698649571/attempts/1"
+    }
+  }
+}

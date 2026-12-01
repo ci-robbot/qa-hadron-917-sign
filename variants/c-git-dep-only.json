@@ -1,0 +1,35 @@
+{
+  "buildDefinition": {
+    "buildType": "https://actions.github.io/buildtypes/workflow/v1",
+    "externalParameters": {
+      "workflow": {
+        "ref": "refs/tags/v0.0.1-qa1",
+        "repository": "https://github.com/ci-robbot/qa-hadron-917-sign",
+        "path": ".github/workflows/qa.yml"
+      }
+    },
+    "internalParameters": {
+      "github": {
+        "event_name": "push",
+        "repository_id": "1479621382",
+        "repository_owner_id": "105103991"
+      }
+    },
+    "resolvedDependencies": [
+      {
+        "uri": "git+https://github.com/ci-robbot/qa-hadron-917-sign@refs/tags/v0.0.1-qa1",
+        "digest": {
+          "gitCommit": "f32bb73ec5f4e3887709bc3a8afe5d685865f433"
+        }
+      }
+    ]
+  },
+  "runDetails": {
+    "builder": {
+      "id": "https://github.com/ci-robbot/qa-hadron-917-sign/.github/workflows/qa.yml@refs/tags/v0.0.1-qa1"
+    },
+    "metadata": {
+      "invocationId": "https://github.com/ci-robbot/qa-hadron-917-sign/actions/runs/46698649571/attempts/1"
+    }
+  }
+}
